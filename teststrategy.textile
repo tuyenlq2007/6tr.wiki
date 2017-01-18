@@ -1,0 +1,75 @@
+ and Test Strategy
+Reference:
+	KPIs
+	 - http://wiki.en.it-processmaps.com/index.php/ITIL_KPIs_Service_Transition#ITIL_KPIs_Release_and_Deployment_Management
+	Quality Model and Quality characteristics
+	 - https://en.wikipedia.org/wiki/Software_quality
+	 - http://www.arisa.se/compendium/node6.html
+	 - http://www.bth.se/com/besq.nsf/(WebFiles)/CF1C3230DB425EDCC125706900317C44/$FILE/chapter_1.pdf
+	 - http://www.sqa.net/iso9126.html
+	 - sample: http://www.jot.fm/issues/issue_2003_03/article2/
+	 - sample test spec: https://notendur.hi.is/~helmut/publications/BZ_DV_IS_HN_JG/main.pdf
+	Owner Requirements Principles
+	 - http://www.facilities.ufl.edu/leed/resources/OPR.pdf
+	Verification and Validation
+	 - http://macroscope45.web.Customer.com/DMRPEn/html/En_P_2878_99_34_DEL.html
+	 - http://www.chambers.com.au/glossary/verification_validation.php
+	 
+1.	DESIGN AND CONSTRUCTION STRATEGY
+The goal of proper organization is to minimize the project risks and optimize the cost and schedule on the whole. This goal is obtained through division of the main delivery into several drops and depend on priorities.
+Any interaction of different components within E system construction must be taken into account as early as possible.
+
+1.1	OBJECTIVES
+Objectives of the design and construction activities taking into account the system objectives and constraints.
+•	For details of the scope of the E project see ... for all CR’s assigned to active release.
+•	The objectives of the release project’s design and construction activities should support the criteria of the system Stakeholders.
+The following .... requirement group deliverables provide a method and templates to enable projects to identify the Owner Requirements and the User and Developer objectives and the Quality Criteria to evaluate the objectives are met:
+	•	Project - Owner Requirements Principles
+	•	Project - User Principles
+	•	Project - Developer Principles
+	•	Project - Quality Model and Quality characteristics.
+1.1.1. Project - Quality Model and Quality characteristics
+This Project Quality Model and Quality characteristics, which is defined to provide the best standards for evaluating Project [name] in order to ensure high quality of the product, 
+categorizes software quality into six characteristics (factors) which are sub-divided into sub-characteristics (criteria). The characteristics are manifested externally when the software is used as a consequence of internal software attributes.
+				• Functionality: A set of attributes that relate to the existence of a set of functions and their specified properties. The functions are those that satisfy stated or implied needs.
+					- Suitability: Attribute of software that relates to the presence and appropriateness of a set of functions for specified tasks.
+					- Accuracy: Attributes of software that bare on the provision of right or agreed results or effects.
+					- Security: Attributes of software that relate to its ability to prevent unauthorized access, whether accidental or deliberate, to programs and data.
+					- Interoperability: Attributes of software that relate to its ability to interact with specified systems.
+					- Compliance: Attributes of software that make the software adhere to application related standards or conventions or regulations in laws and similar prescriptions.
+				• Reliability: A set of attributes that relate to the capability of software to maintain its level of performance under stated conditions for a stated period of time.
+					- Maturity: Attributes of software that relate to the frequency of failure by faults in the software.
+					- Fault tolerance: Attributes of software that relate to its ability to maintain a specified level of performance in cases of software faults or of infringement of its specified interface.
+					- Recoverability: Attributes of software that relate to the capability to re-establish its level of performance and recover the data directly affected in case of a failure and on the time and effort needed for it.
+					- Compliance: See above.
+				• Usability: A set of attributes that relate to the effort needed for use, and on the individual assessment of such use, by a stated or implied set of users.
+					- Understandability: Attributes of software that relate to the users' effort for recognizing the logical concept and its applicability.
+					- Learnability: Attributes of software that relate to the users' effort for learning its application (for example, operation control, input, output).
+					- Operability: Attributes of software that relate to the users' effort for operation and operation control.
+					- Attractiveness:-
+					- Compliance: Attributes of software that make the software adhere to application related standards or conventions or regulations in laws and similar prescriptions.
+				• Efficiency: A set of attributes that relate to the relationship between the level of performance of the software and the amount of resources used, under stated conditions.
+					- Time behavior: Attributes of software that relate to response and processing times and on throughput rates in performing its function.
+					- Resource behavior: Attributes of software that relate to the amount of resources used and the duration of such use in performing its function.
+					- Compliance: See above.
+				• Maintainability: A set of attributes that relate to the effort needed to make specified modifications.
+					- Analyzability: Attributes of software that relate to the effort needed for diagnosis of deficiencies or causes of failures, or for identification of parts to be modified.
+					- Changeability: Attributes of software that relate to the effort needed for modification, fault removal or for environmental change.
+					- Stability: Attributes of software that relate to the risk of unexpected effect of modifications.
+					- Testability: Attributes of software that relate to the effort needed for validating the modified software.
+					- Compliance: See above.
+				• Portability: A set of attributes that relate to the ability of software to be transferred from one environment to another.
+					- Adaptability: Attributes of software that relate to on the opportunity for its adaptation to different specified environments without applying other actions or means than those provided for this purpose for the software considered.
+					- Installability: Attributes of software that relate to the effort needed to install the software in a specified environment.
+					- Conformance: Attributes of software that make the software adhere to standards or conventions relating to portability.
+					- Replaceability: Attributes of software that relate to the opportunity and effort of using it in the place of specified other software in the environment of that software.					
+				Judicious use of the Quality Model and its quality characteristics will provide the project measurable criteria as well as identification of constraints from the two views: User & Developer.
+				
+1.1.2. 	Project - Quality Model for Testing
+				• Test Effectivity (Functionality):  The test effectivity characteristic describes the capability of the speciﬁed tests to fulﬁl a given test purpose. Test effectivity is the characterisation of the term “functionality” in the context of Test Case Speciﬁcation.		
+					- Test Coverage (Suitability): In the context of Test Plan, the suitability aspect is characterised by test coverage. Coverage constitutes a measure for test completeness and can be measured on different levels, e.g. the degree to which the Test Case Speciﬁcation covers system requirements, system speciﬁcation, or test purpose descriptions.
+					- Test Correctness (Accuracy) : The test correctness characteristic denotes the correctness of the Test Strategy/ Test Plan/ Test Case Speciﬁcation with respect to the system speciﬁcation or the test purposes. Furthermore, a Test Strategy/ Test Plan/ Test Case Speciﬁcation is only correct when it always returns correct test verdicts and when it has reachable end states.
+					- FaultRevealing Capability ( — ) : The fault-revealing capability has been added to the list of subcharacteristics. Obtaining a good coverage with a test suite does not make any statement about the capability of Testing to actually reveal faults. Usage of cause-effect analysis for test creation or usage of mutation testing may be indicators for increased attention to the fault-revealing capability.
+					- Test Effectivity Compliance (Functionality Complicance)
+					*Notes: The interoperability characteristic has been omitted from the Testing quality model. Testing are too abstract for interoperability to play a role. The security aspect has been moved to the reliability characteristic.	
+--Continues--------------------------	
