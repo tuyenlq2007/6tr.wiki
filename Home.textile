@@ -1,3 +1,39 @@
+1)
+l: 416
+http://oxy.fm/?song=eslpod
+
+http://kalin.digicom.bg/ESLPod/
+
+http://tratu.soha.vn/dict/en_vn/Slurp
+
+https://vdict.com/stare,1,0,0.html
+
+https://www.google.com/search?q=back+on+track&biw=1536&bih=736&source=lnms&tbm=isch&sa=X&ved=0ahUKEwih8-2WnqPSAhWEWLwKHX7JAPcQ_AUIBygC#tbm=isch&q=school+crossing
+
+2)
+many
+
+2.1) https://www.google.com/#q=oop
+=>
+https://www.google.com/#q=java
+
+2.2) 
+https://www.google.com/#q=algorithm
+
+http://www.programcreek.com/2012/11/top-10-algorithms
+
+2.3) https://www.google.com/#q=design+patterns
+
+2.4) https://www.google.com/#q=java+concurrency
+
+2.5) https://www.google.com/#q=selenium
+
+questions
+
+
+------
+
+
 isqtp tm
 => practice:
 	+https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=istqb%20test%20manager%20sample%20exam
