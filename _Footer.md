@@ -1,5 +1,19 @@
 
 
+Xong ngondro
+ITVpro
+    *Speak& explain:
+       +explain:advanced tm book/scrum event
+-auto strategy (proof of concept)
+-agile test process
+-scrum process
+       +research: AB testing is the future
+    *Auto is the key:
+       +explain:selenium
+       +explain: Oop
+       +explain: designpatern
+       +Lis eslpod
+       
 QA Q&A
 
 8h
