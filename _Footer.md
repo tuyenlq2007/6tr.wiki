@@ -1,60 +1,78 @@
+0)Software testing fundamental
+0.1) test
+https://www.loginradius.com/engineering/test-cases-for-registration-and-login-page/
+https://www.loginradius.com/fuel/test-cases-for-your-e-commerce-payment-gateway-page/
+https://www.loginradius.com/fuel/writing-test-cases-for-ui/
 
+0.2) template
+http://www.softwaretestinghelp.com/test-case-template-examples/
 
-Xong ngondro
-ITVpro
-    *Speak& explain:
-       +explain:advanced tm book/scrum event
--auto strategy (proof of concept)
--agile test process
--scrum process
-       +research: AB testing is the future
-    *Auto is the key:
-       +explain:selenium
-       +explain: Oop
-       +explain: designpatern
-       +Lis eslpod
-       
-QA Q&A
-
-8h
-Write high level testcases (title and brief description) to test google map for function to find the shortest route
-Write high level testcases (title and brief description) to test vending machine
-Write high level testcases (title and brief description) to test ATM
-Write high level testcases (title and brief description) to test auto flying in airplane
-Write high level testcases (title and brief description) to test a app which has login and signup screen on a mobile app and once you click on signup or login it takes you to a website to fill the remaining details(for sign up) or to perform any activities post login. The screens were provided with all the fields.
-Write a code for reversing letters of string and write test case to test this function
-Write a code for counting the duplicates in a array of strings??and write test case to test this function
-Write high level testcases (title and brief description) to test refrigerator?
-Write high level testcases (title and brief description) to test the usecase "Customers buy a book with the credit card payment option."
-Write high level testcases (title and brief description) to test an function that convert an Array to Array Representation of Binary Heap http://www.cse.hut.fi/en/research/SVG/TRAKLA2/tutorials/heap_tutorial/taulukkona.html
-Millions of data are there, they are chunked across different computer node to reduce the load on RAM, CPU etc. 
-	There is one computer node where data are store after sorting them in different nodes...i.e. sorting is done in different nodes and only the sorted merge happens in the integration node... 
-	Write test cases including function, performance, regression
-How would you test program to generate random with n numbers
-Write boundary test cases for whether a linked list is circular linked list or not? https://www.tutorialspoint.com/data_structures_algorithms/circular_linked_list_algorithm.htm
-How would test this method ? 
-	public static bool DateBetweenDates(DateTime startDate, DateTime endDate, DateTime dateToTest) 
-	{ 
-	if (startDate.Year > dateToTest.Year) 
-	return false; 
-	if (endDate.Year < dateToTest.Year) 
-	return false; 
-	if (startDate.Month > dateToTest.Month) 
-	return false; 
-	if (endDate.Month < dateToTest.Month) 
-	return false; 
-	if (startDate.Day > dateToTest.Day) 
-	return false; 
-	if (endDate.Day < dateToTest.Day) 
-	return false; 
-	else 
-	return true; 
-	}
-How would test yahoo stock market chart
-How to test google search function that enable key word auto completion after a few letters typed.
-How to Find the longest cycle in a graph ?	Write testcase to test
+0.3) defect
+defect report sample
+	http://www.softwaretestinghelp.com/sample-bug-report/
+types-of-software-errors/
+	http://www.softwaretestinghelp.com/types-of-software-errors/
+severify and priority
+	http://www.professionalqa.com/types-of-defects-in-software-testing
 
 	
-Explain:
-Login with username and pass with 1000 classification of user roles
-=> using listbox for usecase+equipvelance+boundary and ad-hoc
+1) Test Levels
+Unit testing
+Integration Testing
+System testing
+2) System testing
+2.1) Functional Testing
+2.1.2) Blackbox Testing
+	2.1.2.1) functional requirements include:
+		•Business Rules
+		•Transaction corrections, adjustments and cancellations
+		•Legal or Regulatory Requirements
+	2.1.2.2)
+	#What steps are needed to develop and run software tests?
+		The following are some of the steps to consider, depending on the project context (large, small, agile, non-agile, etc): (Note: these apply to an overall testing approach or manual testing approach; for more information on automated testing see the SoftwareQATest.com LFAQ page.)
+
+		•Obtain requirements, functional design
+
+		•Identify the application's higher-risk and more important aspects, set priorities, and determine scope and limitations of tests.
+
+		•Determine test approaches and methods - functional, usability tests, whichever are in scope.
+
+		•Determine test environment requirements (hardware, software, configuration, versions, communications, etc.)
+
+		•Determine testware requirements (automation tools, coverage analyzers, test tracking, problem/bug tracking, etc.)
+
+		•Determine test input data requirements
+
+		•Write test cases or test scenarios as needed.
+
+		•Have needed reviews/inspections/approvals of test cases/scenarios/approaches.
+
+		•Prepare test environment and testware, obtain needed user manuals/reference documents/configuration guides/installation guides, set up test tracking processes, set up logging and archiving processes, set up or obtain test input data
+
+		•Obtain/install/configure software releases
+
+		•Perform tests
+
+		•Evaluate and report results
+
+		•Track problems/bugs and fixes
+
+		•Retest as needed
+
+		•Maintain and update test plans, test cases, test environment, and testware through life cycle
+2.2) Non Functional Testing
+	Performance – for example Response Time, Throughput, Utilization, Static Volumetric
+
+2.3) testcase template
+	http://www.softwaretestinghelp.com/test-case-template-examples/
+	
+3) Risks of testing
+	3.1) Requirements
+			Review Requirement:Group review
+	
+4) Defect
+4.1) Defect description
+	http://softwaretestingfundamentals.com/defect-report/
+	
+4.2) Defect life cycle
+	https://www.tutorialspoint.com/software_testing_dictionary/defect_life_cycle.htm
