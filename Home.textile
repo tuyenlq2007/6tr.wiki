@@ -1,5 +1,6 @@
 0)Software testing fundamental
 0.1) test
+
 https://www.loginradius.com/engineering/test-cases-for-registration-and-login-page/
 https://www.loginradius.com/fuel/test-cases-for-your-e-commerce-payment-gateway-page/
 https://www.loginradius.com/fuel/writing-test-cases-for-ui/
@@ -8,10 +9,13 @@ https://www.loginradius.com/fuel/writing-test-cases-for-ui/
 http://www.softwaretestinghelp.com/test-case-template-examples/
 
 0.3) defect
+
 defect report sample
 	http://www.softwaretestinghelp.com/sample-bug-report/
+
 types-of-software-errors/
 	http://www.softwaretestinghelp.com/types-of-software-errors/
+
 severify and priority
 	http://www.professionalqa.com/types-of-defects-in-software-testing
 
@@ -20,6 +24,7 @@ severify and priority
 Unit testing
 Integration Testing
 System testing
+
 2) System testing
 2.1) Functional Testing
 2.1.2) Blackbox Testing
