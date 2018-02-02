@@ -1,63 +1,78 @@
-1)
-l: 416
-http://oxy.fm/?song=eslpod
+0)Software testing fundamental
+0.1) test
+https://www.loginradius.com/engineering/test-cases-for-registration-and-login-page/
+https://www.loginradius.com/fuel/test-cases-for-your-e-commerce-payment-gateway-page/
+https://www.loginradius.com/fuel/writing-test-cases-for-ui/
 
-http://kalin.digicom.bg/ESLPod/
+0.2) template
+http://www.softwaretestinghelp.com/test-case-template-examples/
 
-http://tratu.soha.vn/dict/en_vn/Slurp
+0.3) defect
+defect report sample
+	http://www.softwaretestinghelp.com/sample-bug-report/
+types-of-software-errors/
+	http://www.softwaretestinghelp.com/types-of-software-errors/
+severify and priority
+	http://www.professionalqa.com/types-of-defects-in-software-testing
 
-https://vdict.com/stare,1,0,0.html
+	
+1) Test Levels
+Unit testing
+Integration Testing
+System testing
+2) System testing
+2.1) Functional Testing
+2.1.2) Blackbox Testing
+	2.1.2.1) functional requirements include:
+		•Business Rules
+		•Transaction corrections, adjustments and cancellations
+		•Legal or Regulatory Requirements
+	2.1.2.2)
+	#What steps are needed to develop and run software tests?
+		The following are some of the steps to consider, depending on the project context (large, small, agile, non-agile, etc): (Note: these apply to an overall testing approach or manual testing approach; for more information on automated testing see the SoftwareQATest.com LFAQ page.)
 
-https://www.google.com/search?q=back+on+track&biw=1536&bih=736&source=lnms&tbm=isch&sa=X&ved=0ahUKEwih8-2WnqPSAhWEWLwKHX7JAPcQ_AUIBygC#tbm=isch&q=school+crossing
+		•Obtain requirements, functional design
 
-2)
-many
+		•Identify the application's higher-risk and more important aspects, set priorities, and determine scope and limitations of tests.
 
-2.1) https://www.google.com/#q=oop
-=>
-https://www.google.com/#q=java
+		•Determine test approaches and methods - functional, usability tests, whichever are in scope.
 
-2.2) 
-https://www.google.com/#q=algorithm
+		•Determine test environment requirements (hardware, software, configuration, versions, communications, etc.)
 
-http://www.programcreek.com/2012/11/top-10-algorithms
+		•Determine testware requirements (automation tools, coverage analyzers, test tracking, problem/bug tracking, etc.)
 
-2.3) https://www.google.com/#q=design+patterns
+		•Determine test input data requirements
 
-2.4) https://www.google.com/#q=java+concurrency
+		•Write test cases or test scenarios as needed.
 
-2.5) https://www.google.com/#q=selenium
+		•Have needed reviews/inspections/approvals of test cases/scenarios/approaches.
 
-questions
+		•Prepare test environment and testware, obtain needed user manuals/reference documents/configuration guides/installation guides, set up test tracking processes, set up logging and archiving processes, set up or obtain test input data
 
+		•Obtain/install/configure software releases
 
-------
+		•Perform tests
 
+		•Evaluate and report results
 
-isqtp tm
-=> practice:
-	+https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=istqb%20test%20manager%20sample%20exam
-	+http://www.testingexcellence.com/istqb-quiz/istqb-sample-exam-questions-test-management/
+		•Track problems/bugs and fixes
 
-load/mobile
-design pattern
-=> theory:
-	+https://sourcemaking.com/design_patterns
-	+https://www.tutorialspoint.com/design_pattern/design_pattern_overview.htm
-=> practice
-		+https://www.google.com/#q=design+pattern+questions
+		•Retest as needed
 
-algorithm sort-search
-=> theory: 
-		+http://www.geeksforgeeks.org
-		+https://en.wikipedia.org/wiki/Quicksort
-=> practice
-		+http://quiz.geeksforgeeks.org/quiz-corner/
-core/concurency
-=> theory:
-	+https://www.javacodegeeks.com/2011/09/java-concurrency-tutorial-reentrant.html
-=> practice
-		+http://www.sanfoundry.com/java-mcqs-implementing-runnable-interface/
-		+http://www.careerride.com/Online-practice-test.aspx
-		+http://www.sanfoundry.com/java-questions-answers-freshers-experienced/
-		+http://www.gocertify.com/quizzes/java/scjp2.htm  	+http://www.javamadesoeasy.com/2015/10/collection-java-mcq-150-multiple-choice.html
+		•Maintain and update test plans, test cases, test environment, and testware through life cycle
+2.2) Non Functional Testing
+	Performance – for example Response Time, Throughput, Utilization, Static Volumetric
+
+2.3) testcase template
+	http://www.softwaretestinghelp.com/test-case-template-examples/
+	
+3) Risks of testing
+	3.1) Requirements
+			Review Requirement:Group review
+	
+4) Defect
+4.1) Defect description
+	http://softwaretestingfundamentals.com/defect-report/
+	
+4.2) Defect life cycle
+	https://www.tutorialspoint.com/software_testing_dictionary/defect_life_cycle.htm
